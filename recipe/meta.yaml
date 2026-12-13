@@ -3,7 +3,7 @@
 
 package:
   name: r-jumble
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 03cf71e53c180dc2f0e571e57b5475456faba0c6a7e8ab729d462e5323bf3d4e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
